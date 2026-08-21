@@ -1,0 +1,25 @@
+# 動画と処理の生成物（容量が大きい・実行すれば作られる）
+data/
+backend/templates/
+__pycache__/
+*.pyc
+
+# 記事とその素材（プログラムではない）
+記事バックアップ/
+ideas/
+将棋の棋譜アプリ_記事.html
+将棋の棋譜アプリ_記事.pdf
+将棋の棋譜アプリ_記事.docx
+note記事_将棋の棋譜アプリ.txt
+記事用_*.png
+記事用_*.jpg
+古里将棋同好会HP_掲載文.txt
+作業レポート_*.txt
+システム仕様書.md
+
+# 環境ごとの設定
+.claude/
+
+# 初期の画像認識方式の名残（いまは呼ばれていない）
+backend/detect_moves.py
+backend/recognize_pieces_temp.py
